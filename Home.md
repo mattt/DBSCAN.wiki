@@ -1,1 +1,3 @@
-Welcome to the DBSCAN wiki!
+# Types
+
+  - [DBSCAN](DBSCAN)
